@@ -1,0 +1,25 @@
+{
+  "name": "Tech Stock Daily Analysis",
+  "generatedAt": "2026-06-10T09:34:12.505Z",
+  "marketDate": "2026-06-09",
+  "symbols": [
+    "TSLA",
+    "NVDA",
+    "AAPL"
+  ],
+  "endpoints": [
+    {
+      "path": "/data/market.json",
+      "description": "站点主数据，包含行情、技术指标、分析文本和时间线。"
+    },
+    {
+      "path": "/api/daily-analysis.json",
+      "description": "公开 JSON API，与主数据保持一致。"
+    },
+    {
+      "path": "/api/manifest.json",
+      "description": "API 元信息。"
+    }
+  ],
+  "disclaimer": "本网站内容仅用于学习和研究，不构成投资建议、收益承诺或买卖推荐。"
+}

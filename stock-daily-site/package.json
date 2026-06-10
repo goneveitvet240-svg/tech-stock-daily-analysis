@@ -1,0 +1,11 @@
+{
+  "name": "tech-daily-stock-analysis",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "update:data": "node scripts/update-data.mjs",
+    "build": "npm run update:data",
+    "dev": "npm run update:data && python3 -m http.server 4173 -d public"
+  }
+}
